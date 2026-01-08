@@ -14,14 +14,13 @@ export const metadata: Metadata = {
     title: 'Ajay Adhikari - Project Manager & Digital Leader',
     description:
       'Executive-level portfolio showcasing strategic project management and organizational leadership.',
-    url: 'https://ajay-adhikari.com',
+    url: 'https://adhikariajay.com.np',
     siteName: 'Ajay Adhikari',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Ajay Adhikari - Project Manager',
   },
-  generator: 'v0.app',
 };
 
 export const viewport = {

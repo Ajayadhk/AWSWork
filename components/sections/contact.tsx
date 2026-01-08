@@ -2,6 +2,17 @@
 
 import { Mail, Linkedin, Twitter, Github, Instagram } from 'lucide-react';
 
+const socialLinks = [
+  { icon: Mail, label: 'Email', href: 'mailto:ajay.adhikari.c6@gmail.com' },
+  {
+    icon: Linkedin,
+    label: 'LinkedIn',
+    href: 'https://www.linkedin.com/in/ajay-adhikari-041726152/',
+  },
+  { icon: Twitter, label: 'Twitter', href: 'https://x.com/ajayad12' },
+  { icon: Instagram, label: 'Instagram', href: 'https://instagram.com/ajay_adhikarie' },
+];
+
 export default function ContactSection() {
   return (
     <section
@@ -18,16 +29,7 @@ export default function ContactSection() {
         </h3>
 
         <div className='flex flex-wrap justify-center gap-8 md:gap-12 mb-20'>
-          {[
-            { icon: Mail, label: 'Email', href: 'mailto:ajay.adhikari.c6@gmail.com' },
-            {
-              icon: Linkedin,
-              label: 'LinkedIn',
-              href: 'https://www.linkedin.com/in/ajay-adhikari-041726152/',
-            },
-            { icon: Twitter, label: 'Twitter', href: '#' },
-            { icon: Instagram, label: 'Instagram', href: '#' },
-          ].map((social, idx) => (
+          {socialLinks.map((social, idx) => (
             <a
               key={idx}
               href={social.href}
@@ -43,10 +45,6 @@ export default function ContactSection() {
               </span>
             </a>
           ))}
-        </div>
-
-        <div className='inline-block px-10 py-5 border border-slate-800 rounded-full text-sm font-black tracking-widest uppercase hover:bg-white hover:text-black transition-all duration-300 cursor-pointer'>
-          Download Resume
         </div>
       </div>
     </section>
