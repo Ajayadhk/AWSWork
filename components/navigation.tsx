@@ -1,9 +1,12 @@
 'use client';
 
 import { useState, useEffect } from 'react';
+import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 
 export default function Navigation() {
   const [isScrolled, setIsScrolled] = useState(false);
+  const pathname = usePathname();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -14,12 +17,14 @@ export default function Navigation() {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  const scrollToSection = (id: string) => {
-    const element = document.getElementById(id);
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
-    }
-  };
+  const navItems = [
+    { label: 'Home', href: '/#hero' },
+    { label: 'Skills', href: '/#skills' },
+    { label: 'Experience', href: '/#experience' },
+    { label: 'Portfolio', href: '/#portfolio' },
+    { label: 'Blogs', href: '/blogs' },
+    { label: 'Contact', href: '/#contact' },
+  ];
 
   return (
     <nav
@@ -29,21 +34,16 @@ export default function Navigation() {
     >
       <div className='max-w-7xl mx-auto px-6 h-16 flex items-center justify-center'>
         <div className='flex gap-6 md:gap-10'>
-          {[
-            { label: 'Home', id: 'hero' },
-            { label: 'Skills', id: 'skills' },
-            { label: 'Experience', id: 'experience' },
-            { label: 'Portfolio', id: 'portfolio' },
-            { label: 'Case Study', id: 'case-study' },
-            { label: 'Contact', id: 'contact' },
-          ].map((item) => (
-            <button
-              key={item.id}
-              onClick={() => scrollToSection(item.id)}
-              className='text-[10px] md:text-xs font-bold tracking-widest uppercase hover:text-accent transition-colors text-white mix-blend-difference'
+          {navItems.map((item) => (
+            <Link
+              key={item.href}
+              href={item.href}
+              className={`text-[10px] md:text-xs font-bold tracking-widest uppercase hover:text-accent transition-colors mix-blend-difference ${
+                pathname === item.href ? 'text-accent' : 'text-white'
+              }`}
             >
               {item.label}
-            </button>
+            </Link>
           ))}
         </div>
       </div>
