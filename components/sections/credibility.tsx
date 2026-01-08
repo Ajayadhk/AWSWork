@@ -25,38 +25,40 @@ export default function CredibilitySection() {
 
   return (
     <section id='about' className='py-24 md:py-32 px-6 bg-slate-50'>
-      <div className='max-w-4xl mx-auto text-center' ref={sectionRef}>
+      <aside className='max-w-4xl mx-auto text-center' ref={sectionRef}>
         <h2 className='text-[10px] md:text-xs font-black tracking-[0.4em] uppercase text-slate-400 mb-12'>
           The professional side of me
         </h2>
 
-        <p className='text-xl md:text-2xl lg:text-3xl font-medium leading-relaxed text-slate-800 mb-20'>
-          I am a{' '}
-          <span className='text-black font-bold'>Product Manager with 5+ years of experience</span>.
-          I have a passion for creating products that are both functional and beautiful. I have
-          worked with a variety of clients from startups to large corporations, helping them
-          transform their ideas into successful digital products.
+        <p className='text-lg md:text-xl lg:text-2xl font-medium leading-relaxed text-slate-800 mb-20'>
+          A coordinated{' '}
+          <span className='text-black font-bold'>Project Manager with 5+ years of experience</span>{' '}
+          in all aspects of the SDLC. Experienced in gathering business requirements, developing
+          project scopes, and communicating with stakeholders to ensure predictable, consistent, and
+          successful delivery aligned with business goals.
         </p>
-
+      </aside>
+      {/* Stats */}
+      <aside className='max-w-5xl mx-auto text-center'>
         <div className='grid grid-cols-1 md:grid-cols-3 gap-6 text-left'>
           {[
             {
               value: '5+ YEARS',
-              label: 'Product Management',
+              label: 'Project Management',
               description:
-                'I use design tools to clarify ideas, align vision, and deliver results through collaboration.',
+                'Leading cross-functional teams and managing full project lifecycles using Agile and Scrum methodologies.',
             },
             {
-              value: '4+ YEARS',
-              label: 'UI/UX Design',
+              value: 'DELIVERY',
+              label: 'Consistent Results',
               description:
-                'I turn user insights into clear direction, shared vision, and strategic advantage.',
+                'Successfully delivering complex solutions on-time and within budget with high customer satisfaction.',
             },
             {
-              value: '8+ YEARS',
-              label: 'Graphics Design',
+              value: 'STRATEGY',
+              label: 'Stakeholder MGMT',
               description:
-                'I foster collaboration and empower teams to reach their full potential.',
+                'Coordinating with C-suite executives and senior stakeholders to define goals and adjust plans effectively.',
             },
           ].map((item, idx) => (
             <div
@@ -78,7 +80,7 @@ export default function CredibilitySection() {
             </div>
           ))}
         </div>
-      </div>
+      </aside>
     </section>
   );
 }

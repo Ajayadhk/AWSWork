@@ -50,7 +50,7 @@ export default function HeroSection() {
         </h1>
 
         <p className='text-xs md:text-sm font-bold tracking-[0.3em] text-slate-400 uppercase max-w-2xl leading-loose'>
-          Product Manager | Product Designer | Strategist | Design Thinker
+          Project Manager | Agile Practitioner | Strategic Leader
         </p>
 
         <div className='absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce'>

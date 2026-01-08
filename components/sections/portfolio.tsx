@@ -5,49 +5,49 @@ import Image from 'next/image';
 
 const showcases = [
   {
-    title: 'Hamro Patro',
-    role: 'Product Manager',
+    title: 'Market Risk System',
+    role: 'Project Manager',
     description:
-      "Leading the product strategy for Nepal's largest lifestyle app, focusing on user engagement and feature prioritization for a diverse user base of over 10 million.",
+      'A specialized system for the banking sector to track, manage, and analyze market risks, ensuring regulatory compliance and data-driven risk assessment.',
     image:
       '/home/anupgiri/.gemini/antigravity/brain/45396059-39b8-47ac-991b-4c7e0bac4fe2/hamro_patro_mockup_1767860253973.png',
-    color: 'bg-orange-50',
+    color: 'bg-slate-50',
   },
   {
-    title: 'Sparrow SMS',
-    role: 'Product Manager',
+    title: 'Document Management System',
+    role: 'Project Manager',
     description:
-      'Driving the evolution of enterprise messaging solutions, enabling businesses to scale their communication infrastructure with robust APIs and intuitive dashboards.',
+      'Digitizing organizational paperwork with advanced features like OCR, redaction, and powerful indexing for secure and efficient document storage.',
     image:
       '/home/anupgiri/.gemini/antigravity/brain/45396059-39b8-47ac-991b-4c7e0bac4fe2/sparrow_sms_mockup_1767860271621.png',
-    color: 'bg-blue-50',
+    color: 'bg-slate-50',
   },
   {
-    title: 'Hajiri',
-    role: 'Product Designer',
+    title: 'Risk Management System',
+    role: 'Project Manager',
     description:
-      'Designing a seamless attendance and HR management experience, streamlining workplace operations with a mobile-first approach and QR-based solutions.',
+      'A comprehensive platform managing operational, market, credit, and liquidity risk events, providing a 360-degree view of institutional risk exposure.',
     image:
       '/home/anupgiri/.gemini/antigravity/brain/45396059-39b8-47ac-991b-4c7e0bac4fe2/hajiri_mockup_1767860287098.png',
-    color: 'bg-green-50',
+    color: 'bg-slate-50',
   },
   {
-    title: 'Sajilo',
-    role: 'Lead Product Designer',
+    title: 'Business Process Automation',
+    role: 'Product Owner & Scrum Master',
     description:
-      'Crafting the user journey for an on-demand service marketplace, connecting thousands of service providers with users through an intuitive and trustworthy platform.',
+      'Automating manual bookkeeping and complex workflow processes to drive organizational efficiency and reduce operational overhead.',
     image:
       '/home/anupgiri/.gemini/antigravity/brain/45396059-39b8-47ac-991b-4c7e0bac4fe2/sajilo_mockup_1767860321493.png',
-    color: 'bg-orange-50',
+    color: 'bg-slate-50',
   },
   {
-    title: 'Smart Palika',
-    role: 'Product Manager',
+    title: 'Card Management System',
+    role: 'Business Analyst',
     description:
-      'Modernizing governance through digital citizen services, bringing municipality operations to the fingertips of citizens with transparency and efficiency.',
+      'Designing documentation and implementing a hybrid methodology for a robust Card Management System focused on transaction integrity and user accessibility.',
     image:
       '/home/anupgiri/.gemini/antigravity/brain/45396059-39b8-47ac-991b-4c7e0bac4fe2/smart_palika_mockup_1767860340830.png',
-    color: 'bg-red-50',
+    color: 'bg-slate-50',
   },
 ];
 

@@ -4,38 +4,38 @@ import { useEffect, useRef, useState } from 'react';
 
 const skillCategories = [
   {
-    category: 'Product Management',
+    category: 'Project Management',
     skills: [
-      'Product Roadmap',
-      'Stakeholder Management',
-      'Agile/Scrum',
-      'User Research',
-      'MVP Definition',
+      'Agile & Scrum',
+      'Jira & Confluence',
+      'Risk Management',
+      'Stakeholder MGMT',
+      'SDLC Mastery',
     ],
   },
   {
-    category: 'Product Design',
+    category: 'Leadership',
     skills: [
-      'User Experience (UX)',
-      'User Interface (UI)',
-      'Prototyping',
-      'Design Systems',
-      'Logo & Branding',
+      'Team Management',
+      'Conflict Resolution',
+      'Vendor Management',
+      'Cost Planning',
+      'Performance MGMT',
     ],
   },
   {
-    category: 'Digital Strategy',
-    skills: [
-      'Market Analysis',
-      'Growth Hacking',
-      'Digital Transformation',
-      'Brand Strategy',
-      'Data Analytics',
-    ],
+    category: 'Technical Skills',
+    skills: ['Python & SQL', 'Data Analysis', 'HTML5 & CSS', 'Pandas & Numpy', 'Figma & Trello'],
   },
   {
-    category: 'Design Thinking',
-    skills: ['Empathize', 'Define', 'Ideate', 'Prototype', 'Test'],
+    category: 'Strategic Planning',
+    skills: [
+      'Business Strategy',
+      'Requirement Gathering',
+      'Project Scoping',
+      'Resource Allocation',
+      'Budgeting',
+    ],
   },
 ];
 

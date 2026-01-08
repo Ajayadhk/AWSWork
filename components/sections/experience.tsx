@@ -3,12 +3,9 @@
 import { useEffect, useRef, useState } from 'react';
 
 const companies = [
-  { name: 'Hamro Patro', role: 'Product Manager' },
-  { name: 'Sparrow SMS', role: 'Product Manager' },
-  { name: 'Hajiri', role: 'Product Designer' },
-  { name: 'Sajilo', role: 'Lead Product Designer' },
-  { name: 'Smart Palika', role: 'Product Manager' },
-  { name: 'Sajiloo Solution', role: 'Product Manager' },
+  { name: 'Adex International Ltd.', role: 'Project Manager' },
+  { name: 'General Technology Pvt. Ltd.', role: 'Project Manager' },
+  { name: 'Laba Pvt. Ltd.', role: 'Business Development Officer' },
 ];
 
 export default function ExperienceSection() {
