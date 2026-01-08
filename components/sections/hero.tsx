@@ -37,7 +37,7 @@ export default function HeroSection() {
       <div className='max-w-4xl mx-auto flex flex-col items-center text-center'>
         <div className='relative w-40 h-40 md:w-56 md:h-56 mb-12 rounded-full overflow-hidden border-4 border-slate-700/50 shadow-2xl'>
           <Image
-            src='/home/anupgiri/.gemini/antigravity/brain/45396059-39b8-47ac-991b-4c7e0bac4fe2/profile_photo_1767860115475.png'
+            src='/images/ajay.png'
             alt='Ajay Adhikari'
             fill
             className='object-cover'

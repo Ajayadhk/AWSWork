@@ -9,8 +9,7 @@ const showcases = [
     role: 'Project Manager',
     description:
       'A specialized system for the banking sector to track, manage, and analyze market risks, ensuring regulatory compliance and data-driven risk assessment.',
-    image:
-      '/home/anupgiri/.gemini/antigravity/brain/45396059-39b8-47ac-991b-4c7e0bac4fe2/hamro_patro_mockup_1767860253973.png',
+    image: '/images/hamro_patro_mockup_1767860253973.png',
     color: 'bg-slate-50',
   },
   {
@@ -18,8 +17,7 @@ const showcases = [
     role: 'Project Manager',
     description:
       'Digitizing organizational paperwork with advanced features like OCR, redaction, and powerful indexing for secure and efficient document storage.',
-    image:
-      '/home/anupgiri/.gemini/antigravity/brain/45396059-39b8-47ac-991b-4c7e0bac4fe2/sparrow_sms_mockup_1767860271621.png',
+    image: '/images/sparrow_sms_mockup_1767860271621.png',
     color: 'bg-slate-50',
   },
   {
@@ -27,8 +25,7 @@ const showcases = [
     role: 'Project Manager',
     description:
       'A comprehensive platform managing operational, market, credit, and liquidity risk events, providing a 360-degree view of institutional risk exposure.',
-    image:
-      '/home/anupgiri/.gemini/antigravity/brain/45396059-39b8-47ac-991b-4c7e0bac4fe2/hajiri_mockup_1767860287098.png',
+    image: '/images/hajiri_mockup_1767860287098.png',
     color: 'bg-slate-50',
   },
   {
@@ -36,8 +33,7 @@ const showcases = [
     role: 'Product Owner & Scrum Master',
     description:
       'Automating manual bookkeeping and complex workflow processes to drive organizational efficiency and reduce operational overhead.',
-    image:
-      '/home/anupgiri/.gemini/antigravity/brain/45396059-39b8-47ac-991b-4c7e0bac4fe2/sajilo_mockup_1767860321493.png',
+    image: '/images/sajilo_mockup_1767860321493.png',
     color: 'bg-slate-50',
   },
   {
@@ -45,8 +41,7 @@ const showcases = [
     role: 'Business Analyst',
     description:
       'Designing documentation and implementing a hybrid methodology for a robust Card Management System focused on transaction integrity and user accessibility.',
-    image:
-      '/home/anupgiri/.gemini/antigravity/brain/45396059-39b8-47ac-991b-4c7e0bac4fe2/smart_palika_mockup_1767860340830.png',
+    image: '/images/smart_palika_mockup_1767860340830.png',
     color: 'bg-slate-50',
   },
 ];
@@ -117,9 +112,6 @@ export default function PortfolioSection() {
                 <p className='text-slate-500 text-lg md:text-xl leading-relaxed mb-10'>
                   {item.description}
                 </p>
-                <div className='inline-flex items-center gap-2 text-xs font-black tracking-widest uppercase border-b-2 border-black pb-1 hover:text-accent hover:border-accent transition-colors cursor-pointer'>
-                  Case Study coming soon
-                </div>
               </div>
             </div>
           ))}
